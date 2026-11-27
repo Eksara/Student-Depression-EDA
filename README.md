@@ -1,5 +1,3 @@
-# Student-Depression-EDA
-Exploratory data analysis (EDA) and visual diagnostics of student depression risk factors using Python, pandas, seaborn, and matplotlib.
 # Student Depression Detection — Exploratory Data Analysis
 
 Visual exploratory data analysis (EDA) of the [Student Depression Detection Dataset](https://www.kaggle.com/datasets/mkhoirulmustaqim/student-depression-detection-dataset) using Python, `pandas`, `seaborn`, and `matplotlib`.
